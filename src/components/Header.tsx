@@ -70,17 +70,17 @@ export function Header({ onOpenEngineerSheet, onScrollToSection, onBackClick }: 
 
       {/* Desktop Clean 3-Zone Top Bar */}
       <div className="hidden lg:flex max-w-6xl mx-auto h-16 px-8 items-center justify-between gap-8">
-        {/* Zone 1: Single-line Brand Wordmark */}
+        {/* Zone 1: Brand Logo */}
         <a
           href="#overview"
           onClick={(e) => {
             e.preventDefault();
             onScrollToSection('overview');
           }}
-          className="flex items-center gap-2.5 text-[#ffb77d] font-display text-lg font-bold tracking-[0.14em] uppercase whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#ffb77d] rounded"
+          aria-label="CHROMATICS Home"
+          className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-[#ffb77d] rounded"
         >
-          <ChromaticsEmblem className="w-9 h-9" />
-          <span>CHROMATICS</span>
+          <ChromaticsEmblem className="w-14 h-14" />
         </a>
 
         {/* Zone 2: 4 Single-line Navigation Links */}
