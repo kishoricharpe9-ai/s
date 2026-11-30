@@ -1,4 +1,5 @@
 import { ArrowLeft, Phone } from 'lucide-react';
+import chromaticsLogo from '../assets/chromatics-logo.jpg';
 import { ARCHITECT_PROFILE_IMAGE, ENGINEER_PHONE_DISPLAY } from '../data/chromaticsData';
 import { ResilientImage } from './ResilientImage';
 
@@ -8,11 +9,13 @@ interface HeaderProps {
   onBackClick: () => void;
 }
 
-export function ChromaticsEmblem({ className = 'w-6 h-6' }: { className?: string }) {
+export function ChromaticsEmblem({ className = 'w-9 h-9' }: { className?: string }) {
   return (
-    <svg className={className} fill="currentColor" viewBox="0 0 48 48" aria-hidden="true">
-      <path d="M24 4L6 20h4v20h28V20h4L24 4zm-9 16h3v14h-3V20zm6-4h3v18h-3V16zm6 4h3v14h-3V20z" />
-    </svg>
+    <img
+      src={chromaticsLogo}
+      alt="CHROMATICS logo"
+      className={`${className} rounded-md object-cover shrink-0`}
+    />
   );
 }
 
@@ -76,7 +79,7 @@ export function Header({ onOpenEngineerSheet, onScrollToSection, onBackClick }: 
           }}
           className="flex items-center gap-2.5 text-[#ffb77d] font-display text-lg font-bold tracking-[0.14em] uppercase whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#ffb77d] rounded"
         >
-          <ChromaticsEmblem className="w-6 h-6 text-[#ff8c00]" />
+          <ChromaticsEmblem className="w-9 h-9" />
           <span>CHROMATICS</span>
         </a>
 

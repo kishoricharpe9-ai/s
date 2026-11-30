@@ -33,7 +33,7 @@ export function HeroSection() {
       {/* Brand Emblem & Main Catchphrase */}
       <div className="flex flex-col gap-3 relative z-10">
         <div className="flex items-center gap-2 lg:hidden">
-          <ChromaticsEmblem className="w-6 h-6 text-[#ff8c00]" />
+          <ChromaticsEmblem className="w-9 h-9" />
           <span className="font-display text-lg font-medium text-[#ffb77d] tracking-[0.16em] uppercase">
             CHROMATICS
           </span>
