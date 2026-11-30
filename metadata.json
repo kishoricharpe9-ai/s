@@ -1,0 +1,6 @@
+{
+  "name": "CHROMATICS — Acoustic Consultation & WhatsApp Booking",
+  "description": "Bespoke acoustic treatments, home cinema soundproofing, and designer architectural audio consultation with instant WhatsApp project manifest booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
